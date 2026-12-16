@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T12:57:00.800Z",
+  "updatedAt": "2026-12-16T12:50:18.775Z",
   "lastEditedBy": "Derek",
   "journeys": [
     {
@@ -2346,6 +2346,52 @@
       ],
       "createdAt": "2026-12-14T12:52:12.326Z",
       "updatedAt": "2026-12-14T12:56:21.578Z"
+    },
+    {
+      "id": "journey-mxq4mqkt-oeokiq",
+      "title": "Geo Graduation Trip",
+      "titleZh": "新旅程",
+      "subtitle": "Queenstown!!!",
+      "subtitleZh": "",
+      "note": "",
+      "noteZh": "",
+      "color": "sage",
+      "stops": [
+        {
+          "id": "stop-mxq4nadb-5e2y4q",
+          "name": "Beijing",
+          "country": "China",
+          "lat": 39.9057136,
+          "lon": 116.3912972,
+          "note": "",
+          "noteZh": "",
+          "links": []
+        },
+        {
+          "id": "stop-mxq4nhes-o5sx2h",
+          "name": "Queenstown",
+          "region": "Otago",
+          "country": "New Zealand",
+          "lat": -45.0321923,
+          "lon": 168.661,
+          "note": "",
+          "noteZh": "",
+          "links": []
+        }
+      ],
+      "legs": [
+        {
+          "mode": "plane",
+          "route": {
+            "provider": "great-circle",
+            "distanceKm": 10787.6,
+            "status": "routed"
+          },
+          "connection": null
+        }
+      ],
+      "createdAt": "2026-12-16T12:48:47.117Z",
+      "updatedAt": "2026-12-16T12:50:08.630Z"
     }
   ]
 }
