@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T12:52:26.430Z",
+  "updatedAt": "2026-12-16T13:03:36.349Z",
   "lastEditedBy": "Derek",
   "journeys": [
     {
@@ -2350,7 +2350,7 @@
     {
       "id": "journey-mxq4mqkt-oeokiq",
       "title": "Geo Graduation Trip",
-      "titleZh": "新旅程",
+      "titleZh": "",
       "subtitle": "Queenstown!!!",
       "subtitleZh": "",
       "note": "",
@@ -2368,6 +2368,17 @@
           "links": []
         },
         {
+          "id": "stop-mxq4vwa4-e9vskb",
+          "name": "Wellington",
+          "region": "Wellington",
+          "country": "New Zealand",
+          "lat": -41.2887953,
+          "lon": 174.7772114,
+          "note": "",
+          "noteZh": "",
+          "links": []
+        },
+        {
           "id": "stop-mxq4nhes-o5sx2h",
           "name": "Queenstown",
           "region": "Otago",
@@ -2377,6 +2388,27 @@
           "note": "",
           "noteZh": "",
           "links": []
+        },
+        {
+          "id": "stop-mxq4wigu-sio3ke",
+          "name": "Perth",
+          "region": "Western Australia",
+          "country": "Australia",
+          "lat": -31.9558967,
+          "lon": 115.8605784,
+          "note": "",
+          "noteZh": "",
+          "links": []
+        },
+        {
+          "id": "stop-mxq4wonr-ev1ilb",
+          "name": "Beijing",
+          "country": "China",
+          "lat": 39.9057136,
+          "lon": 116.3912972,
+          "note": "Back Home",
+          "noteZh": "",
+          "links": []
         }
       ],
       "legs": [
@@ -2384,14 +2416,41 @@
           "mode": "plane",
           "route": {
             "provider": "great-circle",
-            "distanceKm": 10787.6,
+            "distanceKm": 10781.4,
+            "status": "routed"
+          },
+          "connection": null
+        },
+        {
+          "mode": "plane",
+          "route": {
+            "provider": "great-circle",
+            "distanceKm": 647.3,
+            "status": "routed"
+          },
+          "connection": null
+        },
+        {
+          "mode": "plane",
+          "route": {
+            "provider": "great-circle",
+            "distanceKm": 4728.6,
+            "status": "routed"
+          },
+          "connection": null
+        },
+        {
+          "mode": "plane",
+          "route": {
+            "provider": "great-circle",
+            "distanceKm": 7990.8,
             "status": "routed"
           },
           "connection": null
         }
       ],
       "createdAt": "2026-12-16T12:48:47.117Z",
-      "updatedAt": "2026-12-16T12:50:08.630Z"
+      "updatedAt": "2026-12-16T13:02:33.802Z"
     }
   ]
 }
